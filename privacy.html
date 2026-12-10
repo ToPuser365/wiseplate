@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WisePlate – Zásady ochrany osobních údajů / Privacy Policy</title>
+<style>
+  :root { --bg: #f7f8f6; --fg: #1b1d1a; --muted: #5c625a; --accent: #2e6b4a; --card: #ffffff; --line: #e2e5df; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121411; --fg: #e3e6e0; --muted: #a3a99f; --accent: #8fd3a8; --card: #1b1e1a; --line: #2c302a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header .logo { width: 48px; height: 48px; border-radius: 12px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0; }
+  h2 { font-size: 1.15rem; margin: 2em 0 .4em; color: var(--accent); }
+  .lang { margin: 8px 0 28px; color: var(--muted); }
+  .lang a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: .95rem; }
+  section.policy { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 8px 24px 24px; margin-top: 24px; }
+  ul { padding-left: 1.2em; }
+  li { margin: .25em 0; }
+  a { color: var(--accent); }
+  .summary { border-left: 4px solid var(--accent); padding: 4px 0 4px 14px; margin: 16px 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="logo" src="icon.png" alt="" width="48" height="48">
+    <h1>WisePlate</h1>
+  </header>
+  <p class="lang"><a href="#cs">Česky</a> · <a href="#en">English</a></p>
+
+  <section class="policy" id="cs" lang="cs">
+    <h1>Zásady ochrany osobních údajů</h1>
+    <p class="meta">Platí od 10. 12. 2026 pro aplikaci WisePlate pro Android.</p>
+
+    <p class="summary"><strong>Ve zkratce:</strong> Údaje, které do aplikace zadáš, zůstávají v paměti tvého telefonu. WisePlate nemá účty ani vlastní server a vývojář k tvým údajům nemá přístup. Mimo telefon odchází jen fotka, kterou sám dáš analyzovat, a číslo čárového kódu, který v telefonu chybí.</p>
+
+    <h2>1. Kdo za aplikací stojí</h2>
+    <p>Aplikaci WisePlate vyvíjí nezávislý vývojář z České republiky. Kontakt: <a href="mailto:wiseplate@email.cz">wiseplate@email.cz</a>.</p>
+
+    <h2>2. Údaje uložené jen v telefonu</h2>
+    <p>Aby aplikace spočítala plán a vedla deník, ukládá do zařízení:</p>
+    <ul>
+      <li>profil: pohlaví, rok a případně den narození, výšku, váhu, cílovou váhu, aktivitu, cíl, tempo a styl stravování,</li>
+      <li>deník jídel, záznamy váhy a vypité vody a vlastní potraviny,</li>
+      <li>nastavení aplikace a API klíč poskytovatele AI, pokud ho zadáš (šifrovaný pomocí Android Keystore).</li>
+    </ul>
+    <p>Tyto údaje se nikam neodesílají. Vývojář je nevidí, neukládá ani nezpracovává.</p>
+
+    <h2>3. Co odchází mimo telefon</h2>
+    <ul>
+      <li><strong>Fotky pro analýzu.</strong> Když vyfotíš nebo vybereš z galerie jídlo či etiketu a dáš ji analyzovat, aplikace pošle fotku, jazyk aplikace a případnou tvou poznámku přímo poskytovateli AI, kterého máš v aplikaci nastavený (Google Gemini, Anthropic Claude nebo OpenAI ChatGPT), s tvým vlastním API klíčem. <strong>Vývojáři ani na žádný jiný server se fotka neposílá.</strong> Údaje z profilu ani deníku se nepřikládají. Zpracování se řídí zásadami daného poskytovatele:
+        <a href="https://policies.google.com/privacy">Google</a>,
+        <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>,
+        <a href="https://openai.com/policies/privacy-policy">OpenAI</a>.
+        Tlačítko „Vyzkoušet“ u klíče se jen zeptá poskytovatele na seznam dostupných modelů.</li>
+      <li><strong>Čárové kódy.</strong> Když naskenovaný výrobek není v databázi v telefonu, aplikace se zeptá databáze <a href="https://world.openfoodfacts.org">Open Food Facts</a>. Pošle jen číslo kódu, nic o tobě.</li>
+    </ul>
+    <p>Jako u každého spojení přes internet vidí server, na který se aplikace připojí, IP adresu tvého zařízení.</p>
+
+    <h2>4. Co aplikace nedělá</h2>
+    <ul>
+      <li>Nemá účty ani registraci a nemá vlastní server.</li>
+      <li>Neobsahuje analytiku, sledování ani nástroje třetích stran na sběr dat.</li>
+      <li>Nepředává ani neprodává žádné údaje.</li>
+    </ul>
+
+    <h2>5. Oprávnění</h2>
+    <ul>
+      <li><strong>Fotoaparát</strong>: skenování čárových kódů a fotky jídla nebo etiket.</li>
+      <li><strong>Oznámení</strong> a <strong>spuštění po restartu</strong>: připomínky jídel, vody a večerní souhrn, jen pokud je zapneš.</li>
+      <li><strong>Internet</strong>: jen pro funkce popsané v bodě 3.</li>
+    </ul>
+
+    <h2>6. Zálohy</h2>
+    <p>Zálohu deníku vytvoříš jen na svůj pokyn a uložíš ji tam, kam sám vybereš (soubor neobsahuje API klíče). Pokud máš v telefonu zapnutou zálohu Androidu do účtu Google, může Android zálohovat i data aplikace; API klíče jsou ze zálohy vyloučené. Tuto zálohu provádí Google podle nastavení tvého telefonu.</p>
+
+    <h2>7. Uchování a smazání</h2>
+    <p>Údaje zůstávají v telefonu, dokud je v aplikaci nesmažeš. Všechny je smažeš odinstalováním aplikace nebo v Nastavení Androidu → Aplikace → WisePlate → Úložiště → Vymazat data.</p>
+
+    <h2>8. Tvoje práva</h2>
+    <p>Protože vývojář tvé údaje nezískává, máš je plně pod kontrolou přímo v aplikaci: můžeš je kdykoli zobrazit, upravit, exportovat nebo smazat. S dotazy se můžeš obrátit na kontakt výše. Máš také právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+
+    <h2>9. Děti</h2>
+    <p>Aplikace není určena dětem mladším 15 let.</p>
+
+    <h2>10. Změny</h2>
+    <p>Pokud se zásady změní (například kvůli nové funkci), aktualizovaná verze bude na této stránce s novým datem platnosti.</p>
+  </section>
+
+  <section class="policy" id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective 10 December 2026 for the WisePlate app for Android.</p>
+
+    <p class="summary"><strong>In short:</strong> The data you enter stays in the memory of your phone. WisePlate has no accounts and no server of its own, and the developer has no access to your data. The only things that leave the phone are a photo you choose to analyse and the number of a barcode missing from the database on the phone.</p>
+
+    <h2>1. Who is behind the app</h2>
+    <p>WisePlate is developed by an independent developer from the Czech Republic. Contact: <a href="mailto:wiseplate@email.cz">wiseplate@email.cz</a>.</p>
+
+    <h2>2. Data stored only on your phone</h2>
+    <p>To calculate your plan and keep your diary, the app stores on the device:</p>
+    <ul>
+      <li>your profile: sex, year and optionally day of birth, height, weight, target weight, activity, goal, pace and diet style,</li>
+      <li>your food diary, weight and water records and your own foods,</li>
+      <li>app settings and the AI provider API key, if you enter one (encrypted with the Android Keystore).</li>
+    </ul>
+    <p>This data is not sent anywhere. The developer does not see, store or process it.</p>
+
+    <h2>3. What leaves the phone</h2>
+    <ul>
+      <li><strong>Photos for analysis.</strong> When you take or pick a photo of a meal or label and analyse it, the app sends the photo, the app language and your optional note directly to the AI provider you set up in the app (Google Gemini, Anthropic Claude or OpenAI ChatGPT), using your own API key. <strong>The photo is not sent to the developer or to any other server.</strong> No profile or diary data is attached. The provider's policy applies:
+        <a href="https://policies.google.com/privacy">Google</a>,
+        <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>,
+        <a href="https://openai.com/policies/privacy-policy">OpenAI</a>.
+        The "Test" button next to the key only asks the provider for the list of available models.</li>
+      <li><strong>Barcodes.</strong> If a scanned product is not in the database on your phone, the app asks <a href="https://world.openfoodfacts.org">Open Food Facts</a>. Only the barcode number is sent, nothing about you.</li>
+    </ul>
+    <p>As with any internet connection, the server the app connects to sees your device's IP address.</p>
+
+    <h2>4. What the app does not do</h2>
+    <ul>
+      <li>No accounts, no sign-up and no server of its own.</li>
+      <li>No analytics, tracking or third-party data collection tools.</li>
+      <li>No data is shared or sold.</li>
+    </ul>
+
+    <h2>5. Permissions</h2>
+    <ul>
+      <li><strong>Camera</strong>: scanning barcodes and photographing meals or labels.</li>
+      <li><strong>Notifications</strong> and <strong>run at startup</strong>: meal and water reminders and the evening summary, only if you turn them on.</li>
+      <li><strong>Internet</strong>: only for the features in section 3.</li>
+    </ul>
+
+    <h2>6. Backups</h2>
+    <p>A diary backup is created only when you ask for it and saved where you choose (it contains no API keys). If Android backup to your Google account is turned on, Android may also back up the app's data; API keys are excluded. That backup is done by Google according to your phone's settings.</p>
+
+    <h2>7. Retention and deletion</h2>
+    <p>Your data stays on the phone until you delete it in the app. You can delete all of it by uninstalling the app or in Android Settings → Apps → WisePlate → Storage → Clear data.</p>
+
+    <h2>8. Your rights</h2>
+    <p>Since the developer does not receive your data, you control it fully in the app: you can view, edit, export or delete it at any time. Questions can be sent to the contact above. You also have the right to lodge a complaint with a data protection authority, in the Czech Republic the Office for Personal Data Protection (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+
+    <h2>9. Children</h2>
+    <p>The app is not intended for children under 15.</p>
+
+    <h2>10. Changes</h2>
+    <p>If this policy changes (for example because of a new feature), the updated version will be published on this page with a new effective date.</p>
+  </section>
+</main>
+</body>
+</html>
